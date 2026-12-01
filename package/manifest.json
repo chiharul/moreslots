@@ -1,0 +1,9 @@
+{
+  "name": "moreslots",
+  "version_number": "1.0.3",
+  "website_url": "https://github.com/chiharul/moreslots",
+  "description": "Client-side: up to 10 hotbar slots, each with its own keybind. Press F8 in game, click a slot, press a key. Esc unassigns.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
